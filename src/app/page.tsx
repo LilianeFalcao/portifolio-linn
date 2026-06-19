@@ -11,6 +11,8 @@ import runas from "@/assets/Runas.png"
 import jornadaL from "@/assets/jornada.png"
 import Bambole from "@/assets/bambole.jpg"
 import linkedin from "@/assets/linkedin.svg"
+import PequenosPassos from "@/assets/PequenosPassos_Login.png"
+
 import {
   SectionInicial, 
   Titulo, 
@@ -47,16 +49,16 @@ const projetos = [
     titulo: "Jornada do Leitor",
     descricao: "Projeto desenvolvido para matéria de Programação Web no curso de Bacharelado em sistemas de Informação. É um site para acompanhamento de progresso de leitura para mangás.",
     imagem: jornadaL,
-    tags: ["Next.js", "FastAPI", "Styled Components", "Tailwind-CSS", "TypeScript"],
+    tags: ["Next.js", "FastAPI", "Tailwind-CSS", "TypeScript"],
     github: "https://github.com/LilianeFalcao/JornadaDoLeitor_Nextjs",
     deploy: "https://jornada-do-leitor-nextjs.vercel.app/"
   },
   {
     id: 3,
     titulo: "E-Commerce",
-    descricao: "E-commerce front-end desenvolvido para estudos de ReactJS.",
+    descricao: "E-commerce front-end desenvolvido para estudos de React.js.",
     imagem: linnCommerce,
-    tags: ["ReactJS","HTML", "CSS", "JavaScript"],
+    tags: ["ReactJS","HTML", "CSS", "JavaScript", "Tailwind-CSS"],
     github: "https://github.com/LilianeFalcao/LinnComerce.git",
   },
   {
@@ -76,11 +78,18 @@ const desenvolvimento = [
     titulo: "Bambolê - App",
     descricao: "Iniciativa de Alana Lopes Matos (UFS) em conjunto com minha autoria, estabelecemos o app Bambolê como solução móvel.",
     imagem: Bambole,
-    tags: ["React-Native", "Expo", "SQLite", "Supabase"],
+    tags: ["React-Native", "Expo", "SQLite", "Supabase", "Offline-First"],
     github: "https://github.com/LilianeFalcao/labAplicacoesMoveis",
-    deploy: "https://github.com/LilianeFalcao/labAplicacoesMoveis",
+    deploy: "https://github.com/LilianeFalcao/labAplicacoesMoveis/releases/tag/v1.0.0",
     portfolioParceira: "https://msha.ke/piitulas",
     contatoParceira: "https://www.linkedin.com/in/alana-lopes-581366312/"
+  },
+  {
+    id: 2,
+    titulo: "Projeto PequenosPassos - Sistema de Gestão para Psicologia Infantil",
+    descricao: "Desenvolvimento de um ecossistema de software Bi-Frontal (Painel Administrativo e Portal dos Pais), para modernizar a gestão administrativa e financeira de uma clínica real de psicologia infantil. O sistema foi projetado em duas frentes: um painel de controle robusto para a profissional gerenciar prontuários, agendas e faturas, e um portal móvel seguro e intuitivo para que os pais acompanhem laudos, históricos de presença e realizem pagamentos.",
+    imagem:  PequenosPassos,
+    tags: ["Next.js", "SupaBase", "Tailwind-CSS", "TypeScript", "Vercel Cron Jobs"],
   }
 ];
 
@@ -243,7 +252,7 @@ export default function Home() {
                 <span className="text-[#5C1D25] font-bold"> React.js, Next.js, Node.js e Python</span>. 
               </p>
               <p>
-                Tenho grande interesse na intersecção entre o <span className="font-semibold text-slate-900">desenvolvimento FullStack</span> e o 
+                Tenho grande interesse na intersecção entre o <span className="text-[#5C1D25] font-bold">desenvolvimento FullStack</span> e o 
                 <span className="text-[#5C1D25] font-bold"> design de interfaces (UX/UI)</span>.
               </p>
             </div>
