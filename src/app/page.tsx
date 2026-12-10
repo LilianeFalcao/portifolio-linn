@@ -242,18 +242,16 @@ export default function Home() {
               <div className="h-[2px] flex-1 bg-gradient-to-r from-[#5C1D25] to-transparent" />
             </div>
 
-            <div className="text-slate-700 leading-relaxed text-left md:text-lg mb-12 space-y-6">
+            <div className="text-slate-700 leading-relaxed text-justify md:text-lg mb-12 space-y-6">
               <p>
-                Me formei como <span className="font-semibold text-slate-900">Técnico em Informática</span> pelo 
-                <span className="text-[#5C1D25] font-bold"> CEFET-MG (Campus Varginha)</span>, onde consolidei minha base em lógica e desenvolvi meus primeiros projetos.
+                Tenho formação <span className="font-semibold text-slate-900">Técnica em Informática</span> e sou <span className="font-semibold text-slate-900">graduando em Sistemas de Informação</span> na <span className="text-[#5C1D25] font-bold"> Universidade Federal de Ciência e Inovação: UFCI-MG (Campus Varginha)</span>. 
+                Minha trajetória na tecnologia começou durante a formação técnica, quando desenvolvi meus primeiros projetos e construí uma base em programação e desenvolvimento de software.              </p>
+              <p>
+                Possuo experiência no desenvolvimento de aplicações web e APIs REST, trabalhando com diferentes tecnologias e ferramentas. Também aplico práticas de engenharia de software, como testes unitários e desenvolvimento orientado por especificações e testes, buscando construir soluções organizadas, confiáveis e de fácil manutenção.
               </p>
               <p>
-                Atualmente, curso <span className="font-semibold text-slate-900">Bacharelado em Sistemas de Informação</span> também pelo CEFET-MG e foco meu desenvolvimento em tecnologias modernas como 
-                <span className="text-[#5C1D25] font-bold"> React.js, Next.js, Node.js e Python</span>. 
-              </p>
-              <p>
-                Tenho grande interesse na intersecção entre o <span className="text-[#5C1D25] font-bold">desenvolvimento FullStack</span> e o 
-                <span className="text-[#5C1D25] font-bold"> design de interfaces (UX/UI)</span>.
+                Tenho especial interesse na intersecção entre <span className="text-[#5C1D25] font-bold">desenvolvimento FullStack</span> e o 
+                <span className="text-[#5C1D25] font-bold"> design de interfaces (UX/UI)</span>, combinando conhecimentos técnicos e atenção à experiência do usuário para criar soluções digitais funcionais e intuitivas.
               </p>
             </div>
             <Skills />
@@ -404,13 +402,15 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl">
             <div className="space-y-4">
-              <h3 className="text-2xl font-bold text-[#5C1D25]">Vamos conversar?</h3>
-              <p className="text-slate-600">
-                Tenho total disponibilidade para novos projetos e colaborações, especialmente na intersecção entre 
-                <span className="text-[#5C1D25] font-semibold"> Desenvolvimento e Design</span>.
+              <h3 className="text-2xl font-bold text-[#5C1D25]"> Vamos conversar?</h3>
+              <p className="text-slate-600 text-justify">
+                Estou em busca de oportunidades de estágio e desenvolvimento júnior, além de novos desafios e colaborações em projetos de tecnologia.
+              </p>
+              <p className="text-slate-600 text-justify">
+                Entre em contato para trocar ideias, conhecer meus projetos ou conversar sobre possíveis oportunidades!  
               </p>
             </div>
-            <div className="flex flex-col gap-4">
+            <div className="flex flex-col justify-center gap-4">
               <a href="mailto:falcao.licontato@gmail.com" target="_blank"
                 className="flex items-center gap-3 p-4 bg-white border-l-4 border-[#5C1D25] rounded-r-lg shadow-sm hover:translate-x-2 transition-transform">
                 <span className="font-bold text-[#5C1D25]">Email:</span>
